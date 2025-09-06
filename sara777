@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara777 Matka - Win Big Now!</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #000000, #ffd70033); /* Black to light gold gradient */
+            color: #ffd700; /* Yellow/gold text */
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        header {
+            padding: 15px;
+            animation: fadeIn 1s;
+        }
+        .logo {
+            width: 80px; /* Adjust as per logo */
+        }
+        h1 {
+            font-size: 22px;
+            margin: 10px 0;
+            color: #ffeb3b; /* Bright yellow */
+            text-shadow: 0 0 5px #000;
+            animation: bounce 1s;
+        }
+        .hook-text {
+            font-size: 18px;
+            color: #ffca28; /* Warm yellow */
+            animation: blink 1.5s infinite;
+            margin: 5px 0;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        @keyframes blink { 50% { opacity: 0.6; } }
+        .cta-button {
+            background: #ff9800; /* Orange-gold for button */
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 10px;
+            margin: 10px 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-transform: uppercase;
+        }
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ffeb3b;
+        }
+        .features {
+            padding: 10px;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.7); /* Dark overlay */
+            border-radius: 10px;
+            margin: 10px auto;
+            width: 90%;
+        }
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            margin: 5px 0;
+            color: #fff9c4; /* Light yellow */
+        }
+        footer {
+            padding: 10px;
+            font-size: 10px;
+            background: #000;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            color: #ffca28;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://via.placeholder.com/80x40?text=Sara777" alt="Sara777 Logo" class="logo">
+        <h1>Download Sara777 Matka Now!</h1>
+        <p class="hook-text">💰 Unlock Your Winning Streak Today!</p>
+        <p class="hook-text">🎯 First 100 Users Get 50 Rs Bonus!</p>
+        <button class="cta-button" onclick="window.location.href='https://sara777matka.biz/download';">Grab APK Now</button>
+    </header>
+
+    <section class="features">
+        <h2>Why Choose Sara777?</h2>
+        <ul>
+            <li>⚡ Instant Live Results</li>
+            <li>💸 24x7 Withdrawals (Min 100 Rs)</li>
+            <li>📞 24x7 Support</li>
+            <li>🚀 Auto Deposits</li>
+            <li>🔥 Trusted by 50,000+ Players</li>
+        </ul>
+    </section>
+
+    <footer>
+        18+ only. Gamble responsibly. Operated by Gama International, Isle of Man.<br>
+        Minimum Deposit: 100 Rs | Fast Payouts Guaranteed!
+    </footer>
+
+    <script>
+        // Dynamic time update for urgency
+        function updateTime() {
+            const now = new Date();
+            const options = { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' };
+            document.querySelectorAll('.hook-text')[1].textContent = `🎯 First 100 Users Get 50 Rs Bonus! Time: ${now.toLocaleTimeString('en-US', options)} IST!`;
+        }
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>
